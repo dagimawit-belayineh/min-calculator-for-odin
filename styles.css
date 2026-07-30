@@ -1,0 +1,81 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: #1a1a2e;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.calculator {
+  background: #16213e;
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+  width: 340px;
+}
+
+.display {
+  background: #0f3460;
+  color: #e0e0e0;
+  font-size: 2.5rem;
+  font-weight: 300;
+  text-align: right;
+  padding: 16px 20px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  min-height: 72px;
+  overflow: hidden;
+  word-wrap: break-word;
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+.btn {
+  padding: 16px;
+  font-size: 1.25rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.15s, transform 0.1s;
+  background: #1a1a40;
+  color: #e0e0e0;
+  user-select: none;
+}
+
+.btn:hover {
+  background: #2a2a5e;
+}
+
+.btn:active {
+  transform: scale(0.95);
+}
+
+.operator {
+  background: #1a3a6e;
+  color: #4fc3f7;
+}
+
+.operator.active {
+  background: #4fc3f7;
+  color: #1a1a2e;
+}
+
+.equals {
+  background: #e94560;
+  color: white;
+}
+
+.equals:hover {
+  background: #ff6b81;
+}
